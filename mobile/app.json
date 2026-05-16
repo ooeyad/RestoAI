@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "RestoAI",
+    "slug": "restoai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "restoai",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.restoai.app"
+    },
+    "android": {
+      "package": "com.restoai.app"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "apiBaseUrl": "http://localhost:4000/api/v1"
+    }
+  }
+}
